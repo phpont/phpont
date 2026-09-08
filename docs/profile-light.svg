@@ -52,7 +52,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -88,7 +88,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -157,7 +157,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 </tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 </tspan></text>
     <rect class="cursor-value" x="494.20" y="96" width="6" height="15"/></g><g id="state-08" data-animation-state="8" visibility="hidden"><set attributeName="visibility" to="visible" begin="585ms" dur="50ms" fill="remove"/><use href="#panel"/><g clip-path="url(#ascii-viewport)"><use href="#ascii-line-0"/>
       <use href="#ascii-line-1"/>
       <use href="#ascii-line-2"/>
@@ -170,7 +170,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <rect class="cursor-value" x="545.20" y="96" width="6" height="15"/></g><g id="state-09" data-animation-state="9" visibility="hidden"><set attributeName="visibility" to="visible" begin="635ms" dur="50ms" fill="remove"/><use href="#panel"/><g clip-path="url(#ascii-viewport)"><use href="#ascii-line-0"/>
       <use href="#ascii-line-1"/>
       <use href="#ascii-line-2"/>
@@ -183,7 +183,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <rect class="cursor-value" x="463.60" y="116" width="6" height="15"/></g><g id="state-10" data-animation-state="10" visibility="hidden"><set attributeName="visibility" to="visible" begin="685ms" dur="50ms" fill="remove"/><use href="#panel"/><g clip-path="url(#ascii-viewport)"><use href="#ascii-line-0"/>
       <use href="#ascii-line-1"/>
@@ -200,7 +200,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <rect class="cursor-value" x="484.00" y="136" width="6" height="15"/></g><g id="state-11" data-animation-state="11" visibility="hidden"><set attributeName="visibility" to="visible" begin="735ms" dur="50ms" fill="remove"/><use href="#panel"/><g clip-path="url(#ascii-viewport)"><use href="#ascii-line-0"/>
@@ -218,7 +218,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim,</tspan></text>
@@ -237,7 +237,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -256,7 +256,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -276,7 +276,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -299,7 +299,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -323,7 +323,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -347,7 +347,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -372,7 +372,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -397,7 +397,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -425,7 +425,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -454,7 +454,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -483,7 +483,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -515,7 +515,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -547,7 +547,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -582,7 +582,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -617,7 +617,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -653,7 +653,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -689,7 +689,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -725,7 +725,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -760,7 +760,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -796,7 +796,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -831,7 +831,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
@@ -866,7 +866,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>

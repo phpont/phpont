@@ -35,7 +35,7 @@
     <text x="380" y="40" class="primary">phpont</text>
     <text x="380" y="60" class="muted">──────</text>
     <text x="380" y="90"><tspan class="key">OS</tspan><tspan class="primary">: </tspan><tspan class="value">Debian GNU/Linux</tspan></text>
-    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">19 years</tspan></text>
+    <text x="380" y="110"><tspan class="key">Uptime</tspan><tspan class="primary">: </tspan><tspan class="value">20 years</tspan></text>
     <text x="380" y="130"><tspan class="key">WM</tspan><tspan class="primary">: </tspan><tspan class="value">Niri</tspan></text>
     <text x="380" y="150"><tspan class="key">Shell</tspan><tspan class="primary">: </tspan><tspan class="value">zsh</tspan></text>
     <text x="380" y="170"><tspan class="key">Editor</tspan><tspan class="primary">: </tspan><tspan class="value">Neovim, VS Code</tspan></text>
